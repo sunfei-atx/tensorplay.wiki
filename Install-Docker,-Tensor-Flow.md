@@ -46,4 +46,4 @@ To list all running and stopped containers, showing only their container id
 
 To remove all containers that are NOT running
 
-`docker rm \`docker ps -aq -f status=exited\``
+`docker rm `docker ps -aq -f status=exited``
