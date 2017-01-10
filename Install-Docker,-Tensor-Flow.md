@@ -14,3 +14,36 @@ Add the new GPG key. This commands downloads the key with the ID 58118E89F3A9128
 
 `$ sudo apt-get update`
 
+Verify that APT is pulling from the right repository
+
+`$ apt-cache policy docker-engine`
+
+For Ubuntu Trusty, Wily, and Xenial, install the linux-image-extra-* kernel packages, which allows you use the aufs storage driver.
+
+`$ sudo apt-get install linux-image-extra-$(uname -r) linux-image-extra-virtual`
+
+`$ sudo apt-get update`
+
+`$ sudo apt-get install docker-engine`
+
+`$ sudo service docker start`
+
+`$ sudo docker run hello-world`
+
+
+
+To list all running and stopped containers
+
+`docker ps -a`
+
+To list all running containers (just stating the obvious and also example use of -f filtering option)
+
+`docker ps -a -f status=running`
+
+To list all running and stopped containers, showing only their container id
+
+`docker ps -aq`
+
+To remove all containers that are NOT running
+
+`docker rm `docker ps -aq -f status=exited``
