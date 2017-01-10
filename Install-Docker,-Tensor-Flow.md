@@ -30,6 +30,13 @@ For Ubuntu Trusty, Wily, and Xenial, install the linux-image-extra-* kernel pack
 
 `$ sudo docker run hello-world`
 
+Create the docker group.
+
+    $ sudo groupadd docker
+
+Add your user to the docker group.
+
+    $ sudo usermod -aG docker $USER
 
 
 To list all running and stopped containers
